@@ -1,59 +1,90 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=00E5FF&center=true&vCenter=true&width=900&lines=Shiro;C+%2F+Python+Developer;EPITA+Student;Building+clean+projects+with+a+neon+touch" alt="Typing SVG" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shiro-go&label=profile+views&color=0ea5e9&style=for-the-badge" />
-</p>
+# Shiro / シロ
 
----
+**Systems programming · Game engines · Artificial intelligence**
 
-## `> Mastered languages`
+<sub>Understand the system. Build it from the ground up. Make it better.</sub>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,python,html,css,js,git,github,linux,bash,vim,neovim&theme=dark" />
-</p>
+<br>
 
-## `> contribution_grid`
+[![Portfolio](https://img.shields.io/badge/Portfolio-0a0f1f?style=for-the-badge&logo=githubpages&logoColor=59d7ff)](https://shiro-go.github.io/Portfolio/)
+[![Personal website](https://img.shields.io/badge/Personal_site-0a0f1f?style=for-the-badge&logo=firefoxbrowser&logoColor=59d7ff)](https://shiro-go.github.io/Shiro/)
+[![Contact](https://img.shields.io/badge/Contact-0a0f1f?style=for-the-badge&logo=gmail&logoColor=59d7ff)](https://shiro-go.github.io/Shiro/#contact)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Shiro-go/Shiro-go/output/snake.svg" alt="snake animation" />
-</p>
+</div>
 
 ---
 
-## `> whoami`
+## `01 / whoami`
 
-```bash
-name:        Shiro
-school:      EPITA
-focus:       C, Python, algorithms, software projects
-environment: Linux / Archcraft / Hyprland / WSL
-style:       neon, clean, efficient
-status:      building
-````
+I'm Shiro, a computer science student at EPITA and a developer who enjoys understanding what happens beneath the abstractions.
+
+I like building systems from first principles: rendering pipelines, game mechanics, memory management, mathematical models and tools that make complex ideas easier to explore. I care about how software feels as much as how it works.
+
+I prefer small, intentional dependencies, modular architecture and measurable improvements. Games are where I bring engineering, creativity and world-building together.
+
+## `02 / current direction`
+
+| Area | What I'm working toward |
+| :--- | :--- |
+| **Game technology** | Custom 3D engines, rendering, physics and interconnected gameplay systems. |
+| **Artificial intelligence** | Understanding neural networks from the mathematics upward, with the goal of building my own AI systems. |
+| **Systems programming** | Efficient C, memory management, data structures and low-level architecture. |
+| **Developer tools** | Small, usable applications with a clear purpose and thoughtful interfaces. |
+
+## `03 / selected public projects`
+
+| Project | Description |
+| :--- | :--- |
+| [Wolfenstein-style raycaster](https://github.com/Shiro-go/3d-game-wolfenstein-like) | A Pygame raycasting prototype with a two-level campaign. |
+| [Sorting Visualizer](https://github.com/Shiro-go/Sorting-visualizer) | Six sorting algorithms in C, terminal animations and operation comparisons. |
+| [Python Physics Sandbox](https://github.com/Shiro-go/python-game) | A 2D experiment in fixed-step simulation, movement and camera tracking. |
+| [Quick-Calc](https://github.com/Shiro-go/swe-testing-assignment) | A small Python calculator with a separate controller and automated tests. |
+| [BluePulse](https://github.com/Shiro-go/BluePulse) | A collaborative 2024 hackathon project about ocean ecosystems. |
+
+Some of my more recent engine and image-processing experiments are still private.
+
+### Browser tools
+
+| Tool | Open |
+| :--- | :--- |
+| Markdown Visualizer — live preview, draft recovery and print export | [Launch](https://shiro-go.github.io/markdown-visualizer/) · [Source](https://github.com/Shiro-go/markdown-visualizer) |
+| Todo List — local tasks, deadlines and search | [Launch](https://shiro-go.github.io/todo-list/) · [Source](https://github.com/Shiro-go/todo-list) |
+| Personal project directory | [Explore](https://shiro-go.github.io/Shiro/) |
+
+### Learning notes
+
+[HTML](https://github.com/Shiro-go/learnhtml) · [CSS](https://github.com/Shiro-go/learncss) · [Git & GitHub](https://github.com/Shiro-go/learngit)
+
+## `04 / toolkit`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,cs,html,css,js,git,linux,arch,vim&theme=dark" alt="C, C++, Python, C#, HTML, CSS, JavaScript, Git, Linux, Arch Linux and Vim" />
+</p>
+
+```text
+Primary language    C
+Development         Arch Linux / Hyprland
+Graphics            OpenGL / GLSL / software rendering
+Workflow            Understand → design → implement → measure → refine
+```
+
+## `05 / activity`
+
+<details>
+<summary>Contribution activity and GitHub metrics</summary>
+<br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Shiro-go/Shiro-go/output/snake.svg" alt="GitHub contribution snake" />
+  <img src="https://raw.githubusercontent.com/Shiro-go/Shiro-go/main/github-metrics.svg" alt="GitHub activity metrics" />
+</p>
+</details>
 
 ---
 
-## `> github_stats`
+<div align="center">
 
+<sub>Always learning. Always building.</sub>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Shiro-go/Shiro-go/main/github-metrics.svg" />
-</p>
-
----
-
-## `> contact`
-
-<p align="center">
-  <a href="mailto:gosalbesadam@gmail.com">
-    <img src="https://img.shields.io/badge/email-gosalbesadam%40gmail.com-0a0f1f?style=for-the-badge&logo=gmail&logoColor=00e5ff" />
-  </a>
-  <a href="https://github.com/Shiro-go">
-    <img src="https://img.shields.io/badge/github-Shiro--go-0a0f1f?style=for-the-badge&logo=github&logoColor=00e5ff" />
-  </a>
-  <a href="https://shiro-go.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/portfolio-visit-0a0f1f?style=for-the-badge&logo=vercel&logoColor=00e5ff" />
-  </a>
-</p>
+</div>
